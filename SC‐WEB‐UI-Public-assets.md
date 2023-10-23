@@ -6,3 +6,6 @@
 
 # Dialog with Layouts
 <img width="1108" alt="image" src="https://github.com/gtiminskis-sc/sc-web-ui-storybook-public-assets/assets/99148986/7ef19e5d-03f1-43c9-9586-1dfe1c1f476e">
+
+# Interview Layout example
+![test](https://github.com/gtiminskis-sc/sc-web-ui-storybook-public-assets/assets/99148986/01549b02-56dc-4fc3-92ad-c596977aa8ba)
